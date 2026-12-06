@@ -13,12 +13,12 @@ int main(void)
     int A[ROWA][COLA], B[ROWB][COLB];
     int C[ROWC][COLC];
 
-    printf("¿é¤J¯x°} A (2 x 4)¤¸¯À:\n");
+    printf("è¼¸å…¥çŸ©é™£ A (2 x 4)å…ƒç´ :\n");
     for (int i = 0; i < ROWA; i++)
         for (int j = 0; j < COLA; j++)
             scanf("%d", &A[i][j]);
 
-    printf("¿é¤J¯x°} B (4 x 5)¤¸¯À:\n");
+    printf("è¼¸å…¥çŸ©é™£ B (4 x 5)å…ƒç´ :\n");
     for (int i = 0; i < ROWB; i++)
         for (int j = 0; j < COLB; j++)
             scanf("%d", &B[i][j]);
@@ -32,7 +32,7 @@ int main(void)
             for (int k = 0; k < COLA; k++)
                 C[i][j] += A[i][k] * B[k][j];
 
-    printf("\n¯x°} C = A x B (2 x 5):\n");
+    printf("\nçŸ©é™£ C = A x B (2 x 5):\n");
 
     for (int i = 0; i < ROWC; i++)
     {
